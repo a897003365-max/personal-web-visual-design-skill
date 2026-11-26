@@ -25,7 +25,7 @@ description: "按个人网页视觉规范设计、改版和审查网站、产品
 ## 必查入口
 
 - 所有选择与筛选控件：[统一边框与组合状态](references/web-visual-standards.md#control-borders)。
-- 数据页面：[表格](references/data-display.md#tables)、[必显数据标签](references/data-display.md#chart-labels)及相关图表交互。
+- 数据页面：[数据看板结构](references/data-display.md#dashboard-layout)、[表格](references/data-display.md#tables)、[必显数据标签](references/data-display.md#chart-labels)及相关图表交互。
 - 内容图片与说明：[灯箱](references/web-visual-standards.md#images)、[克制注释](references/web-visual-standards.md#copy)。
 - 复用目标项目现有组件、框架与主题接口；本技能负责视觉与交互，不规定业务计算、采集机制或部署架构。
 

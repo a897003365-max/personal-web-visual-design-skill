@@ -21,6 +21,7 @@
 - [ ] 按[表格规则](data-display.md#tables)及其后续章节检查布局、冻结、排序分页和展开。
 - [ ] 按[数据标签](data-display.md#chart-labels)、[图例](data-display.md#chart-legend)检查默认显示、显隐联动和恢复。
 - [ ] 按[图形与坐标](data-display.md#chart-marks)、[图表类型](data-display.md#chart-type)核对比例及边界状态。
+- [ ] 按[数据看板结构](data-display.md#dashboard-layout)核对三种标记、联动和排序；按[变化语义](data-display.md#change)核对可比天数、已知条数和特殊日期提示。
 - [ ] 验证当前页面涉及的[日期](data-display.md#date)、[配置](data-display.md#config)、[加载刷新](data-display.md#states)操作。
 
 ## 规范维护时
