@@ -13,6 +13,7 @@
 ## 发现路径
 
 - 默认安装器写入 `CODEX_HOME/skills`，未设置时写入当前用户 `.codex/skills`。
+- 业务项目在 `AGENTS.md` 或开工清单中，按当前执行环境的技能发现路径指向已安装的 `personal-web-visual-design/SKILL.md`，配套技能沿该入口中的同级相对链接加载。
 - 使用共享技能路径的平台可通过 `--target` 指定 `.agents/skills`；Claude Code 可指定 `.claude/skills`。
 - 只更新本次明确的目标路径。技能正文和资源保持一致，平台元数据按宿主能力使用；`agents/openai.yaml` 为 Codex 展示元数据。
 - 同一次主版本更新检查当前使用的安装副本；其他平台仅在用户要求同步时更新。旧入口替换时移出发现路径，保留恢复副本。
